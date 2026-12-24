@@ -42,13 +42,6 @@ All gap conclusions are local observations against the `yosys + nextpnr-xilinx +
 
 Each PR includes a local bitstream build + hardware verification on QMTech Wukong V1 (Artix-7 XC7A200T, IDCODE `0x03636093`).
 
-## What's NOT in this release
-
-The following documents were prepared locally but **excluded from this public branch**:
-
-- `fpga/audit/Bounty_Board.md` — bounty board template (P0–P5 tasks, budgets, acceptance criteria)
-- `fpga/audit/Smart_Contract.md` — smart contract sketch for verification-based payouts
-
 ## Next Steps
 
 1. Review all audit documents for accuracy and completeness.
